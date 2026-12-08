@@ -24,7 +24,7 @@ I bring the methods of precision physics to machine learning: rigorous statistic
 - **Now:** Research Scientist at UM6P, and ATLAS Collaboration member at CERN
 - **PhD:** Particle Physics, Université Clermont Auvergne (2022)
 - **Highlight:** contributed to the ATLAS observation of quantum entanglement in top quarks, published in *Nature* (2024)
-- **Teaching:** 945 h in physics, C++, Python, ML and autonomous systems at ELISA Aerospace
+- **Teaching:** 945+ hours in physics, C++, Python, ML and autonomous systems at Université Clermont Auvergne and ELISA Aerospace & Defense (France)
 
 ### Expertise
 
