@@ -60,6 +60,14 @@ I bring the methods of precision physics to machine learning: rigorous statistic
 | 2019 – 2022 | Doctoral Researcher, ATLAS · Teaching Assistant | Université Clermont Auvergne, France |
 | 2018 – 2019 | Research Intern (IJCLab) · Summer Student (CMS) | Paris-Saclay · CERN |
 
+### Education
+
+| Year | Degree | Institution |
+|---|---|---|
+| 2022 | PhD in Particle Physics (CNRS-funded) | Université Clermont Auvergne, France |
+| 2019 | MSc in High Energy Physics, Astronomy & Computational Physics, First Class Honours | Université Cadi Ayyad, Morocco |
+| 2017 | BSc in Fundamental Physics, with Honours | Université Ibn Zohr, Morocco |
+
 ---
 
 <p align="center"><sub>Open to research collaboration, student supervision, industry partnerships and invited talks.</sub></p>
