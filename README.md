@@ -19,7 +19,7 @@
 
 ### About
 
-I bring the methods of precision physics to machine learning: rigorous statistics, large-scale simulation and careful calibration, applied to intelligent systems and data-driven discovery.
+I am **Abdellah Tnourji** (Tnourji Abdellah). I bring the methods of precision physics to machine learning: rigorous statistics, large-scale simulation and careful calibration, applied to intelligent systems and data-driven discovery.
 
 - **Now:** Research Scientist at UM6P, and ATLAS Collaboration member at CERN
 - **PhD:** Particle Physics, Université Clermont Auvergne (2022)
