@@ -3,7 +3,7 @@
 <p align="center">
   <b>Research Scientist · Physicist · Educator</b><br/>
   Data Science &amp; Machine Learning · Mohammed VI Polytechnic University (UM6P), Rabat<br/>
-  Former experimental high-energy physicist, ATLAS Collaboration, CERN
+  Experimental high-energy physicist, ATLAS Collaboration, CERN
 </p>
 
 <p align="center">
