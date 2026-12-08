@@ -56,8 +56,8 @@ I bring the methods of precision physics to machine learning: rigorous statistic
 |---|---|---|
 | 2026 – present | Research Scientist, Data Science & ML | UM6P, Rabat |
 | 2019 – present | Member, ATLAS Collaboration | CERN, Geneva |
-| 2022 – 2026 | Research Professor of Physics & Computing | ELISA Aerospace, France |
-| 2019 – 2022 | Doctoral Researcher, ATLAS | Université Clermont Auvergne |
+| 2022 – 2026 | Research Professor of Physics & Computing | ELISA Aerospace & Defense, France |
+| 2019 – 2022 | Doctoral Researcher, ATLAS · Teaching Assistant | Université Clermont Auvergne, France |
 | 2018 – 2019 | Research Intern (IJCLab) · Summer Student (CMS) | Paris-Saclay · CERN |
 
 ---
